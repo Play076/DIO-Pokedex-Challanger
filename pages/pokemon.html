@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon</title>
+    <!-- Normalize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+        integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>PokeDex</title>
+
+    <!-- Roboto Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/pokedex.css">
+</head>
+
+<body>
+    <section class="content pokedex-content">
+        <navbar class="navbar">
+            <button id="back" onclick="window.location.href='../index.html'" class="btn" type="button">Back</button>
+        </navbar>
+        <div id="PokemonSelected">
+            <!--<span id="pokemonId" class="number">#001</span>
+            <span id="pokemonName" class="name">Bulbasaur</span>
+            <ol>
+                <li id="pokemonType1" class="pokemon-type">Grass</li>
+                <li id="pokemonType2" class="pokemon-type">Poison</li>
+            </ol>
+
+            <span id="pokemonImg" class="pokemon-img">
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+                    alt="Bulbasaur">
+            </span>
+
+            <navbar class="navbar">
+                <button id="BtnAbout" onclick="" class="btnPokemonSelected active" type="button">About</button>
+                <button id="BtnStats" onclick="" class="btnPokemonSelected" type="button">Base stats</button>
+                <button id="BtnEvolution" onclick="" class="btnPokemonSelected" type="button">Evolution</button>
+                <button id="BtnMoves" onclick="" class="btnPokemonSelected" type="button">Moves</button>
+            </navbar>
+
+            <div id="pokemonInfoAbout" class="pokemon-info">
+                <p id="pokemonDescription">Bulbasaur can be seen napping in bright sunlight. There is a seed on its
+                    back. By soaking up the sun's rays, the seed grows progressively larger.</p>
+            </div>
+            <div id="pokemonInfoMoves" class="pokemon-moves">
+                <ol>
+
+                </ol>
+            </div>-->
+        </div>
+    </section>
+
+    <script type="module" src="../assets/services/api.js"></script>
+    <script type="module" src="../assets/script/pokemon-evolution-model.js"></script>
+    <script type="module" src="../assets/script/pokemon-model.js"></script>
+    <script type="module" src="../assets/script/poke-api.js"></script>
+    <script type="module" src="../assets/script/pokemon-id.js"></script>
+</body>
+
+</html>
